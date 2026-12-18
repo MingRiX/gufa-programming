@@ -87,12 +87,6 @@ cp rules/gufa.md .cursor/rules/gufa.mdc
 任何时候说「别喷了」即可切回普通教练语气。垃圾话只针对代码和学习态度，
 绝不人身攻击。
 
-## 分享文案（朋友圈 / 抖音简介用）
-
-> 一问一答 · 不懂拒答 · 自己动手 · 挨骂成长。
-> 我做了个「古法编程」skill，让 AI 从代写变教练——问它代码它不写，先反问你原理；你自己敲完，它还喷你垃圾话。开源，支持 Claude Code / Codex / Gemini / Hermes / Kimi / 通义灵码。
-> https://github.com/MingRiX/gufa-programming
-
 ## License
 
 MIT © [剡鎏泽 (MingRiX)](https://github.com/MingRiX)
